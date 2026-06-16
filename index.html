@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAB Craft-Where Art Meets Heart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="images/sabcraft-favicon.ico">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar container">
+            <a href="#hero" class="logo" data-aos="fade-right" data-aos-delay="200">SAB craft</a>
+            <div class="menu-toggle" id="mobile-menu-toggle" data-aos="fade-left" data-aos-delay="3">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li data-aos="fade-down" data-aos-delay="4"><a href="#hero" class="nav-link">Home</a></li>
+                <li class="dropdown" data-aos="fade-down" data-aos-delay="5">
+                    <a href="#categories" class="nav-link dropdown-toggle">Explore <i
+                            class="fas fa-chevron-down dropdown-arrow"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#category-jewelry" data-aos="fade-down" data-aos-delay="1">Handmade Jewelry</a>
+                        <a href="#products" data-aos="fade-down" data-aos-delay="2">Home Decor</a>
+                        <a href="#category-gifts" data-aos="fade-down" data-aos-delay="3">Unique Gifts</a>
+                        <a href="#products" data-aos="fade-down" data-aos-delay="4">New Arrivals</a>
+                        <a href="#gifts-birthday" data-aos="fade-down" data-aos-delay="5">Birthday Gifts</a>
+                        <a href="#gifts-anniversary" data-aos="fade-down" data-aos-delay="6">Anniversary Gifts</a>
+                        <a href="#products" data-aos="fade-down" data-aos-delay="7">Seasonal Gifts</a>
+                        <a href="#gifts-custom" class="dropdown-toggle" data-aos="fade-down" data-aos-delay="8">Custom
+                            Crafts <i class="fas fa-chevron-right dropdown-arrow-right"></i></a>
+                        <a href="#custom-design" data-aos="fade-down" data-aos-delay="9">Design Your Own</a>
+                        <a href="#custom-engraving" data-aos="fade-down" data-aos-delay="10">Engraving Service</a>
+                    </div>
+                </li>
+                <li data-aos="fade-down" data-aos-delay="6"><a href="#about" class="nav-link">Our Story</a></li>
+                <li data-aos="fade-down" data-aos-delay="7"><a href="#process" class="nav-link">The Journey</a></li>
+                <li data-aos="fade-down" data-aos-delay="8"><a href="#testimonials" class="nav-link">Voices</a></li>
+                <li data-aos="fade-down" data-aos-delay="9"><a href="#contact" class="nav-link">Connect</a></li>
+                <li class="nav-icons" data-aos="fade-down" data-aos-delay="10">
+                    <a href="#" class="search-icon" aria-label="Search"><i class="fas fa-search"></i></a>
+                    <a href="#cart-page" class="cart-icon" aria-label="Shopping Cart"><i
+                            class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                    <a href="#login-page" class="user-icon" aria-label="User Account"><i
+                            class="fas fa-user-circle"></i></a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="search-overlay" id="searchOverlay" data-aos="fade-in" data-aos-delay="11">
+        <div class="search-box">
+            <button class="close-search-btn" id="closeSearchBtn" data-aos="fade-left"
+                data-aos-delay="12">&times;</button>
+            <input type="text" id="searchInput" placeholder="Search for products, categories..."
+                aria-label="Search input" data-aos="fade-up" data-aos-delay="13">
+            <button> id="executeSearchBtn" class="search-box-btn" data-aos="fade-right" data-aos-delay="14"><i
+                    class="fas fa-search"></i></button>
+            <div id="searchResults" class="search-results" data-aos="fade-up" data-aos-delay="15">
+                <p class="no-results-message">Type to search for amazing crafts!</p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <section class="page-section login-page" id="login-page" data-aos="fade-up" data-aos-delay="16">
+    <h2 class="section-title animate-on-scroll" data-aos="fade-up" data-aos-delay="17">
+      Welcome to SAB Craft
+      <p><small>Login or Register to explore exclusive collections.</small></p>
+    </h2>
+
+      <div class="form-toggle" data-aos="fade-up" data-aos-delay="17">
+        <button id="showLoginBtn" class="active">Login</button>
+        <button id="showRegisterBtn">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="auth-form active" data-aos="fade-up" data-aos-delay="20">
+        <h3>Sign In</h3>
+l
+        <div class="form-group" data-aos="fade-up" data-aos-delay="21">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="your.email@example.com" required autocomplete="username">
+        </div>
+
+        <div class="form-group" data-aos="fade-up" data-aos-delay="22">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" required autocomplete="current-password">
+        </div>
+
+        <div class="form-options" data-aos="fade-up" data-aos-delay="23">
+          <label class="remember-me">
+            <input type="checkbox" id="rememberMe"> Remember me
+          </label>
+          <a href="#" class="forgot-password">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary auth-btn" data-aos="fade-up" data-aos-delay="24">Log In</button>
+        <div id="loginMessage" class="form-message" data-aos="fade-up" data-aos-delay="25"></div>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="auth-form" data-aos="fade-up" data-aos-delay="26">
+        <h3>Create Account</h3>
+
+        <div class="form-group" data-aos="fade-up" data-aos-delay="27">
+          <label for="registerName">Full Name</label>
+          <input type="text" id="registerName" placeholder="Your Full Name" required autocomplete="name">
+        </div>
+
+        <div class="form-group" data-aos="fade-up" data-aos-delay="28">
+          <label for="registerEmail">Email Address</label>
+          <input type="email" id="registerEmail" placeholder="your.email@example.com" required autocomplete="email">
+        </div>
+
+        <div class="form-group" data-aos="fade-up" data-aos-delay="29">
+          <label for="registerPassword">Password</label>
+          <input type="password" id="registerPassword" placeholder="Create a password" required autocomplete="new-password">
+        </div>
+
+        <div class="form-group" data-aos="fade-up" data-aos-delay="30">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" id="confirmPassword" placeholder="Confirm your password" required autocomplete="new-password">
+        </div>
+
+        <button type="submit" class="btn btn-primary auth-btn" data-aos="fade-up" data-aos-delay="31">Register</button>
+        <div id="registerMessage" class="form-message" data-aos="fade-up" data-aos-delay="32"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<body>
+  <section class="page-section cart-page" id="cart-page" data-aos="fade-up" data-aos-delay="35">
+    <h2 class="section-title animate-on-scroll" data-aos="fade-up" data-aos-delay="36">
+      Your Artisan Cart
+    </h2>
+    <p class="section-subtitle animate-on-scroll" data-aos="fade-up" data-aos-delay="37">
+      Review your selected handmade treasures.
+    </p>
+
+    <div class="cart-items" id="cartItemsContainer" data-aos="fade-up" data-aos-delay="38">
+      <div class="empty-cart-message" data-aos="fade-up" data-aos-delay="39">
+        <i class="fas fa-shopping-basket"></i>
+        <p>Your cart is currently empty. <br> Time to discover some art!</p>
+        <a href="#products" class="btn btn-primary mt-3" data-aos="fade-up" data-aos-delay="40">
+          Start Shopping
+        </a>
+      </div>
+    </div>
+
+    <div class="cart-summary" id="cartSummary" data-aos="fade-up" data-aos-delay="41">
+      <div class="summary-line" data-aos="fade-up" data-aos-delay="42">
+        <span>Subtotal:</span>
+        <span id="cartSubtotal">₹0.00</span>
+      </div>
+      <div class="summary-line" data-aos="fade-up" data-aos-delay="43">
+        <span>Shipping:</span>
+        <span id="cartShipping">Calculated at checkout</span>
+      </div>
+      <div class="summary-line total" data-aos="fade-up" data-aos-delay="44">
+        <span>Total:</span>
+        <span id="cartTotal">₹0.00</span>
+      </div>
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn" disabled data-aos="fade-up" data-aos-delay="45">
+        Proceed to Checkout
+      </button>
+    </div>
+  </section>
+</body>
+    <main>
+        <section class="hero-section" id="hero" data-aos="fade-up" data-aos-delay="46">
+            <div class="hero-content container">
+                <h1 class="hero-title animate-fade-in-up" data-aos="fade-right" data-aos-delay="47">Crafted with
+                    Heart.<br>Designed for You.</h1>
+                <p class="hero-subtitle animate-fade-in-up delay-1s" data-aos="fade-right" data-aos-delay="48">Every
+                    piece tells a story of dedication and artistry.</p>
+                <div class="hero-buttons animate-fade-in-up delay-2s">
+                    <a href="#products" class="btn btn-primary" data-aos="fade-right" data-aos-delay="49">Discover
+                        Wonders</a>
+                    <a href="#process" class="btn btn-secondary" data-aos="fade-right" data-aos-delay="50">Behind the
+                        Art</a>
+                </div>
+            </div>
+
+            <a href="#products" class="hero-scroll-indicator" data-aos="fade-up" data-aos-delay="51">
+                <span>Journey Below</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+        <section class="products-section" id="products" data-aos="fade-up" data-aos-delay="1">
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <h2 class="section-title animate-on-scroll">Our Latest Creations</h2>
+                <p class="section-subtitle animate-on-scroll">Each piece, a unique expression of art.</p>
+<button id="darkToggle" class="dark-toggle">🌙</button>
+
+<div class="filter-sort-bar">
+  <select id="categoryFilter">
+    <option value="">All Categories</option>
+    <option value="Jhumar">Jhumar</option>
+    <option value="Bag">Bag</option>
+    <option value="Key-chain">Key-chain</option>
+  </select>
+
+  <select id="priceSort">
+    <option value="">Sort by Price</option>
+    <option value="low-high">Low to High</option>
+    <option value="high-low">High to Low</option>
+  </select>
+</div>
+
+<div id="productGrid" class="product-grid"></div>
+
+<div class="pagination">
+  <button id="prevPage">⏮</button>
+  <span id="pageIndicator">1</span>
+  <button id="nextPage">⏭</button>
+</div>
+
+
+                <div class="product-grid" id="productGrid">
+                    <!-- Product 1 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="1" data-name="Jhumar"
+                        data-price="699" data-image="Hand-Made Jhumar.png" data-aos="fade-right" data-aos-delay="2">
+                        <a href="Hand-Made Jhumar.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-right" data-aos-delay="3">
+                                <img src="Hand-Made Jhumar.png" alt="Hand-Made Jhumar">
+                            </div>
+                            <h3>Hand-Made Jhumar</h3>
+                            <p class="price">₹699.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="2"
+                        data-name="Jhumar with unique Design" data-price="699"
+                        data-image="Jhumar with unique Design.png" data-aos="fade-left" data-aos-delay="4">
+                        <a href="Jhumar with unique Design.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-left" data-aos-delay="5">
+                                <img src="Jhumar with unique Design.png" alt="Jhumar with unique Design">
+                            </div>
+                            <h3>Jhumar with unique Design</h3>
+                            <p class="price">₹699.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="4"
+                        data-name="Customized-Jhumar" data-price="399" data-image="Customized-Jhumar.png"
+                        data-aos="fade-right" data-aos-delay="6">
+                        <a href="Customized-Jhumar.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-right" data-aos-delay="7">
+                                <img src="Customized-Jhumar.png" alt="Customized-Jhumar">
+                            </div>
+                            <h3>Customized-Jhumar</h3>
+                            <p class="price">₹399.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="3"
+                        data-name="Jhumar-with green multi-color" data-price="499"
+                        data-image="Jhumar with multi-color.png" data-aos="fade-left" data-aos-delay="8">
+                        <a href="Jhumar with multi-color.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-left" data-aos-delay="9">
+                                <img src="Jhumar with multi-color.png" alt="Jhumar with multi-color">
+                            </div>
+                            <h3>Jhumar with multi-color</h3>
+                            <p class="price">₹499.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="5"
+                        data-name="Hand-Made Multi-Colored Hand-Bag" data-price="1599"
+                        data-image="Hand-Made Multi-Colored Hand-Bag.png" data-aos="fade-right" data-aos-delay="10">
+                        <a href="Hand-Made Multi-Colored Hand-Bag.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-right" data-aos-delay="11">
+                                <img src="Hand-Made Multi-Colored Hand-Bag.png" alt="Hand-Made Multi-Colored Hand-Bag">
+                            </div>
+                            <h3>Hand-Made Multi-Colored Hand-Bag</h3>
+                            <p class="price">₹1599.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="6"
+                        data-name="Hand-Made Hand-Bag" data-price="699" data-image="Hand-Made Hand-Bag.png"
+                        data-aos="fade-left" data-aos-delay="12">
+                        <a href="Hand-Made Hand-Bag.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-left" data-aos-delay="13">
+                                <img src="Hand-Made Hand-Bag.png" alt="Hand-Made Hand-Bag">
+                            </div>
+                            <h3>Hand-Made Hand-Bag</h3>
+                            <p class="price">₹699.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="7"
+                        data-name="Hand-Made with Unique flower Design" data-price="599"
+                        data-image="Hand-Made with Unique flower Design.png" data-aos="fade-right" data-aos-delay="14">
+                        <a href="Hand-Made with Unique flower Design.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-right" data-aos-delay="15">
+                                <img src="Hand-Made with Unique flower Design.png"
+                                    alt="Hand-Made handbag with Unique flower Design">
+                            </div>
+                            <h3>Hand-Made handbag with Unique flower Design</h3>
+                            <p class="price">₹599.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="8"
+                        data-name="Hand-Made Wool Key-chain" data-price="199" data-image="Hand-Made Wool Key-chain.png"
+                        data-aos="fade-left" data-aos-delay="16">
+                        <a href="Hand-Made Wool Key-chain.png" target="_blank">
+                            <div class="image-slider" data-aos="fade-left" data-aos-delay="17">
+                                <img src="Hand-made Wool Jelly-Fish.png" alt="Hand-made Wool Jelly-Fish.png">
+                                <img src="Hand-Made Wool Key-chain.png" alt="Hand-Made Wool Key-chain">
+                                <img src="Hand-Made Wool Panda Key-Chain.jpg" alt="Hand-Made Wool Key-chain">
+
+                            </div>
+                            <h3>Hand-Made Wool Key-chain</h3>
+                            <p class="price">₹199.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+
+                    <!-- Product 9 -->
+                    <div class="product-card animate-on-scroll animate-stagger" data-id="9"
+                        data-name="Hand-Made Doremon Key-Chain" data-price="199"
+                        data-image="Hand-Made Doremon Key-Chain.jpg" data-aos="fade-left" data-aos-delay="18">
+                        <a href="Hand-Made Doremon Key-Chain .jpg" target="_blank">
+                            <div class="image-slider" data-aos="fade-left" data-aos-delay="19">
+                                <img src="Hand-Made Doremon Key-Chain .jpg" alt="Hand-Made Doremon Key-Chain">
+                                <img src="Half-WaterMelon.jpg" alt="Half-WaterMelon">
+                                <img src="ShreeKrishnaji.jpg" alt="ShreeKrishnaji">
+                            </div>
+                            <h3>Hand-Made Doremon Key-Chain</h3>
+                            <p class="price">₹199.00</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                            </div>
+                        </a>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Product 10 -->
+<div class="product-card animate-on-scroll animate-stagger" data-id="10"
+    data-name="Hand-Made Cozy Jhumar" data-price="799"
+    data-image="Hand-Made Cozy Jhumar.jpg" data-aos="fade-right" data-aos-delay="20">
+    <a href="Hand-Made Cozy Jhumar.jpg" target="_blank">
+        <div class="image-slider" data-aos="fade-right" data-aos-delay="21">
+            <img src="Hand-Made Cozy Jhumar.jpg" alt="Hand-Made Cozy Jhumar">
+            <img src="Hand-Made Cozy Jhumar.jpg" alt="Handmade Decor Sample 2">
+            <img src="Hand-Made Cozy Jhumar.jpg" alt="Handmade Decor Sample 3">
+        </div>
+        <h3>Hand-Made Cozy Jhumar</h3>
+        <p class="price">₹699.00</p>
+        <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="far fa-star"></i>
+        </div>
+    </a>
+    <button class="btn btn-add-to-cart">Add to Cart</button>
+</div>
+
+
+                </div>
+
+                <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="18">
+                    <a href="#all-products" class="btn btn-primary-outline animate-on-scroll">View All Products</a>
+                </div>
+            </div>
+        </section>
+        <section class="about-section" id="about" data-aos="fade-right" data-aos-delay="100">
+            <div class="container" data-aos="fade-left" data-aos-delay="200">
+                <h2 class="section-title animate-on-scroll" data-aos="fade-right" data-aos-delay="300">Our Story, Our
+                    Craft</h2>
+                <div class="about-content">
+                    <div class="about-image animate-on-scroll" data-aos="fade-left" data-aos-delay="400">
+                        <img src="ourstory.jpg" alt="Craftsman working" data-aos="fade-left" data-aos-delay="500">
+                    </div>
+                    <div class="about-text animate-on-scroll" data-aos="fade-right" data-aos-delay="500">
+                        <p data-aos="fade-left" data-aos-delay="600">At SAB Craft, we pour our heart into every piece,
+                            transforming raw materials into soulful creations. Our journey began with a simple belief:
+                            that true beauty lies in the touch of a human hand. We are dedicated to <strong>preserving
+                                traditional techniques</strong> while infusing modern aesthetics, ensuring each item is
+                            not just unique, but a testament to enduring craftsmanship.</p>
+                        <p data-aos="fade-left" data-aos-delay="700">We meticulously source <strong>sustainable and
+                                ethical materials</strong>, prioritizing quality and environmental responsibility. From
+                            the initial spark of an idea to the final polish, our process is imbued with passion,
+                            precision, and a commitment to bringing exceptional, handcrafted art into your home.</p>
+                        <a href="#contact" class="btn btn-secondary mt-3" data-aos="fade-left"
+                            data-aos-delay="800">Connect with Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section" id="process">
+            <div class="container" data-aos="fade-left" data-aos-delay="100">
+                <h2 class="section-title animate-on-scroll">The Genesis of a Masterpiece</h2>
+                <p class="section-subtitle animate-on-scroll">Witness the meticulous journey from concept to creation.
+                </p>
+
+                <div class="process-steps" data-aos="fade-left" data-aos-delay="200">
+                    <div class="step-card animate-on-scroll" data-step="1">
+                        <div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Inspiration & Sketch</h3>
+                        <p>Every creation begins with a spark—a vision captured in initial sketches.</p>
+                    </div>
+                    <div class="step-card animate-on-scroll" data-step="2">
+                        <div class="icon-wrapper"><i class="fas fa-seedling"></i></div>
+                        <h3>Conscious Sourcing</h3>
+                        <p>We ethically procure the finest sustainable materials, ensuring quality and care.</p>
+                    </div>
+                    <div class="step-card animate-on-scroll" data-step="3">
+                        <div class="icon-wrapper"><i class="fas fa-hand-sparkles"></i></div>
+                        <h3>Artisan Crafting</h3>
+                        <p>Skilled hands, guided by passion, transform raw elements into unique art.</p>
+                    </div>
+                    <div class="step-card animate-on-scroll" data-step="4">
+                        <div class="icon-wrapper"><i class="fas fa-magnifying-glass"></i></div>
+                        <h3>Refinement & Detail</h3>
+                        <p>Each piece undergoes meticulous checks for perfection and intricate detailing.</p>
+                    </div>
+                    <div class="step-card animate-on-scroll" data-step="5">
+                        <div class="icon-wrapper"><i class="fas fa-gift"></i></div>
+                        <h3>Presented with Care</h3>
+                        <p>Thoughtfully packaged and sent, ready to bring joy to its new home.</p>
+                    </div>
+                </div>
+                <div class="process-detail-popup" id="processDetailPopup">
+                    <div class="popup-content">
+                        <button class="close-popup-btn">&times;</button>
+                        <h4 id="popupTitle"></h4>
+                        <p id="popupDescription"></p>
+                        <img id="popupImage" src="" alt="Process detail image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Hear From Our Patrons</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-slide active">
+                    </div>
+                </div>
+                <div class="carousel-dots">
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-newsletter-section">
+            <div class="container text-center">
+                <h2 class="section-title animate-on-scroll">Unlock Exclusive Creations</h2>
+                <p class="section-subtitle animate-on-scroll">Be the first to know about new collections and special
+                    artisan workshops.</p>
+                <form class="newsletter-form animate-on-scroll">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe Now</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" data-aos="fade-right" data-aos-delay="100">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Let's Connect Creatively</h2>
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll">
+                        <h3>Reach Out</h3>
+                        <p><i class="fas fa-envelope"></i> <a
+                                href="mailto:hellosabcraft@gmail.com">hellosabcraft@gmail.com</a></p>
+                        <p><i class="fas fa-hands-helping"></i> For custom orders & collaborations: <a
+                                href="mailto:collaborate@sabcraft.com">collaborate@sabcraft.com</a></p>
+                        <p><i class="fas fa-map-marker-alt"></i> Our Studio: <span class="text-muted">Mumbai,
+                                Maharashtra, India</span></p>
+                        <div class="social-icons" data-aos="fade-left" data-aos-delay="100">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram" data-aos="fade-up"
+                                    data-aos-delay="100"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest" data-aos="fade-up"
+                                    data-aos-delay="150"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" data-aos="fade-up"
+                                    data-aos-delay="200"></i></a>
+                            <a href="#" aria-label="Whatsapp"><i class="fab fa-whatsapp" data-aos="fade-up"
+                                    data-aos-delay="250"></i></a>
+                            <a href="#" aria-label="Phone"><i class="fas fa-phone" data-aos="fade-up"
+                                    data-aos-delay="300"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form animate-on-scroll" data-aos="fade-left" data-aos-delay="100">
+                        <h3>Inquire About a Piece</h3>
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="">I'm interested in...</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="custom">Custom Order</option>
+                                    <option value="collaboration">Collaboration</option>
+                                    <option value="order_status">Order Status</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Share your thoughts or request..." rows="5"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container footer-grid" data-aos="fade-right" data-aos-delay="10">
+            <div class="footer-col about-footer" data-aos="fade-left" data-aos-delay="100">
+                <h3>SAB Craft</h3>
+                <p>Curating handmade treasures, each a unique piece of art, crafted with passion and precision.</p>
+                <div class="footer-social-icons" data-aos="fade-left" data-aos-delay="100">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram" data-aos="fade-up"
+                            data-aos-delay="100"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest" data-aos="fade-up"
+                            data-aos-delay="150"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" data-aos="fade-up"
+                            data-aos-delay="200"></i></a>
+                    <a href="#" aria-label="Whatsapp"><i class="fab fa-whatsapp" data-aos="fade-up"
+                            data-aos-delay="250"></i></a>
+                    <a href="#" aria-label="Phone"><i class="fas fa-phone" data-aos="fade-up"
+                            data-aos-delay="300"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-left" data-aos-delay="200">
+                <h3>Quick Discover</h3>
+                <ul>
+                    <li><a href="#products" data-aos="fade-right" data-aos-delay="10">Shop All</a></li>
+                    <li><a href="#categories" data-aos="fade-left" data-aos-delay="20">Collections</a></li>
+                    <li><a href="#about" data-aos="fade-right" data-aos-delay="30">Our Philosophy</a></li>
+                    <li><a href="#contact" data-aos="fade-left" data-aos-delay="40">Get Support</a></li>
+                    <li><a href="#" data-aos="fade-right" data-aos-delay="50">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-aos="fade-left" data-aos-delay="300">
+                <h3>Craftsmanship</h3>
+                <ul>
+                    <li><a href="#category-jewelry">Jewelry Art</a></li>
+                    <li><a href="#products">Home Decor Art</a></li>
+                    <li><a href="#category-gifts">Gifting Art</a></li>
+                    <li><a href="#">Artisan Spotlight</a></li>
+                    <li><a href="#">Custom Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-footer" data-aos="fade-left" data-aos-delay="400">
+                <h3>Stay Inspired</h3>
+                <p>Join our artisan mailing list for creative insights & exclusive launches.</p>
+                <form class="newsletter-form-footer">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom" data-aos="fade-left" data-aos-delay="500">
+            <p>&copy; 2025 SAB Craft. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of
+                    Service</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+
+  const showLoginBtn = document.getElementById('showLoginBtn');
+  const showRegisterBtn = document.getElementById('showRegisterBtn');
+  const loginForm = document.getElementById('loginForm');
+  const registerForm = document.getElementById('registerForm');
+
+  showLoginBtn.addEventListener('click', () => {
+    showLoginBtn.classList.add('active');
+    showRegisterBtn.classList.remove('active');
+    loginForm.classList.add('active');
+    registerForm.classList.remove('active');
+  });
+
+  showRegisterBtn.addEventListener('click', () => {
+    showRegisterBtn.classList.add('active');
+    showLoginBtn.classList.remove('active');
+    registerForm.classList.add('active');
+    loginForm.classList.remove('active');
+  });
+document.getElementById('registerForm').addEventListener('submit', function (e) {
+    const password = document.getElementById('registerPassword').value;
+    const confirm = document.getElementById('confirmPassword').value;
+    const message = document.getElementById('registerMessage');
+
+    if (password !== confirm) {
+      e.preventDefault();
+      message.textContent = "Passwords do not match!";
+      message.className = "form-message error show";
+    } else {
+      message.textContent = "Registered successfully!";
+      message.className = "form-message success show";
+    }
+  });
+
+        AOS.init({
+            duration: 600,
+            offset: 100,
+            mirror: true,
+        });
+    </script>
+</body> 
+</html>
